@@ -1,23 +1,37 @@
-# Flash Check (nem végleges név): Budapest elektronikus zenei színtere egy weblapon/alkalmazásban
+# ⚡ Flash Check *(nem végleges név)*
+### Budapest elektronikus zenei színtere egy weblapon/alkalmazásban
 
-Hallgató: Jugenheimer Milán  ·  Platform:reszponzív web
+**Hallgató:** Jugenheimer Milán · **Platform:** reszponzív web
 
-Figma tervfájl: https://www.figma.com/board/ETFopqiisPsOhklZHlbtLS/Flash_Check?node-id=1-168&t=GHeH7AnN4AN99QFh-1
+---
 
-FigJam kutatási tábla: <link>
+## 🔗 Projekt linkek
 
-Prototípus: <link, a 6. lépésből>
+| Típus | Hivatkozás |
+| :--- | :--- |
+| 🎨 **Figma tervfájl** | [Megnyitás Figmában](https://www.figma.com/design/E36kWMxGb9Ztb1OPGMGWnD/ux-project-MILAN?t=GUSgt80HI6kIHaKo-1) |
+| 🧠 **FigJam kutatási tábla** | [Megnyitás FigJamben](https://www.figma.com/board/ETFopqiisPsOhklZHlbtLS/Flash_Check?node-id=1-168&t=GHeH7AnN4AN99QFh-1) |
+| 📱 **Prototípus** | `<link, a 6. lépésből>` |
 
-## Az ötlet egy mondatban
-###### A Flash Check segíti a fiatalokat, hogy megtalálják a számukra legérdekesebb esti eventeket, és jegyet váltsanak. Segít a feltörekvő társulatoknak és zenészeknek.
+---
 
-## Állapot
-- [x] 1. lépés · Ötlet és referenciák (határidő: 2. alkalom)
-- [ ] 2. lépés · Benchmark és interjúk (határidő: 3. alkalom)
-- [ ] 3. lépés · Insightok, perszóna, journey map, probléma (határidő: 4. alkalom)
-- [ ] 4. lépés · Koncepció, oldaltérkép, user flow, drótvázak (határidő: 5. alkalom)
-- [ ] 5. lépés · UI kit, képernyők, heurisztikus értékelés (határidő: 6. alkalom)
-- [ ] 6. lépés · Prototípus, teszt, esettanulmány (határidő: záró bemutató)
+## 💡 Az ötlet egy mondatban
 
-## AI-használat (a teljes projekt)
-nem használtam egyelöre
+> **A Flash Check segíti a fiatalokat, hogy megtalálják a számukra legérdekesebb esti eventeket, és jegyet váltsanak. Segít a feltörekvő társulatoknak és zenészeknek.**
+
+---
+
+## 📊 Állapot
+
+- [x] **1. lépés** · Ötlet és referenciák *(határidő: 2. alkalom)*
+- [ ] **2. lépés** · Benchmark és interjúk *(határidő: 3. alkalom)*
+- [ ] **3. lépés** · Insightok, perszóna, journey map, probléma *(határidő: 4. alkalom)*
+- [ ] **4. lépés** · Koncepció, oldaltérkép, user flow, drótvázak *(határidő: 5. alkalom)*
+- [ ] **5. lépés** · UI kit, képernyők, heurisztikus értékelés *(határidő: 6. alkalom)*
+- [ ] **6. lépés** · Prototípus, teszt, esettanulmány *(határidő: záró bemutató)*
+
+---
+
+## 🤖 AI-használat *(a teljes projekt)*
+
+* Helyesírás javítás,
