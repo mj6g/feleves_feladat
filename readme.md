@@ -3,7 +3,7 @@
 
 **Hallgató:** Jugenheimer Milán · **Platform:** reszponzív web
 
-![Flash Check előnézet](./readme_kep.jpg)
+![Flash Check előnézet](./readme_kep.png)
 
 ---
 
