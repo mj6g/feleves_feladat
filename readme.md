@@ -3,19 +3,21 @@
 
 **Hallgató:** Jugenheimer Milán · **Platform:** reszponzív web
 
+![Flash Check előnézet](./readme_kep.jpg)
+
 ---
 
-##  Projekt linkek
+## Projekt linkek
 
 | Típus | Hivatkozás |
 | :--- | :--- |
 | **Figma tervfájl** | [Megnyitás Figmában](https://www.figma.com/design/E36kWMxGb9Ztb1OPGMGWnD/ux-project-MILAN?t=GUSgt80HI6kIHaKo-1) |
 | **FigJam kutatási tábla** | [Megnyitás FigJamben](https://www.figma.com/board/ETFopqiisPsOhklZHlbtLS/Flash_Check?node-id=1-168&t=GHeH7AnN4AN99QFh-1) |
-|  **Prototípus** | `<link, a 6. lépésből>` |
+| **Prototípus** | `<link, a 6. lépésből>` |
 
 ---
 
-##  Az ötlet egy mondatban
+## Az ötlet egy mondatban
 
 > **A Flash Check segíti a fiatalokat, hogy megtalálják a számukra legérdekesebb esti eventeket, és jegyet váltsanak. Segít a feltörekvő társulatoknak és zenészeknek.**
 
@@ -34,4 +36,4 @@
 
 ## AI-használat *(a teljes projekt)*
 
-* Helyesírás javítás,
+- Helyesírás-javítás
