@@ -13,7 +13,7 @@
 | :--- | :--- |
 | **Figma tervfájl** | [Megnyitás Figmában](https://www.figma.com/design/E36kWMxGb9Ztb1OPGMGWnD/ux-project-MILAN?t=GUSgt80HI6kIHaKo-1) |
 | **FigJam kutatási tábla** | [Megnyitás FigJamben](https://www.figma.com/board/ETFopqiisPsOhklZHlbtLS/Flash_Check?node-id=1-168&t=GHeH7AnN4AN99QFh-1) |
-| **Prototípus** | https://www.figma.com/design/Uz0TEuMCk8BHGUyBH1p6DD/FLESH-CHECK?node-id=15-65&t=l8YmiU59mwTntwwv-1 |
+| **Prototípus** | [Megnyitás Figmában](https://www.figma.com/design/Uz0TEuMCk8BHGUyBH1p6DD/FLESH-CHECK?node-id=15-65&t=l8YmiU59mwTntwwv-1) |
 
 ---
 
