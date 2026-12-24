@@ -1,4 +1,4 @@
-# Flash Check *(nem végleges név)*
+# Flash Check 
 ### Budapest elektronikus zenei színtere egy weblapon
 
 **Hallgató:** Jugenheimer Milán · **Platform:** reszponzív web
