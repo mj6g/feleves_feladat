@@ -1,37 +1,40 @@
-#Tesztelés:
+# Tesztelés
 
-T1 = A feladatot hiba nélkül megoldotta. 
+## Tesztesetek
 
-Az esemény oldalán a jegyekhez nem görgetésel hanem a jegyek feliratra való katintásal oldotta meg.
+### T1
+* **Eredmény:** A feladatot hiba nélkül megoldotta.
+* **Megfigyelés:** Az esemény oldalán a jegyekhez nem görgetéssel, hanem a „Jegyek” feliratra való kattintással jutott el.
+* **Tanulság:** A gombot már előre kattinthatónak állítottam be, de most kiderült, hogy lehetne hangsúlyosabb.
 
-Tanulság = A gombot már elöre katinthatónak állitottam be de így most kiderült hogy lhete hangsulyosabb.
+---
 
-##########################################
+### T2
+* **Eredmény:** A feladatot megoldotta, egyszer hibázott.
+* **Megfigyelés:** Az esemény oldalán nem tudta, hogyan kell továbbmenni, és mivel a Figmában a görgetés csak az oldalsó csúszkával lehetséges, ezt jeleznem kellett neki.
+* **Tanulság:** A „Jegy” gombot hangsúlyosabbá kell tennem, és ki kell tesztelni a rendesen görgethető felületet.
 
+---
 
-T2 = A feladotot megoldotta egyszer hibázott.
+### T3
+* **Eredmény:** A feladatot megoldotta.
+* **Megfigyelés:** Az esemény oldalán a „Jegy” gombot használta.
+* **Tanulság:** A „Jegy” gombot hangsúlyosabbá kell tennem, és ki kell tesztelni a rendesen görgethető felületet.
 
-AZ esemény oldalán nem tudta hogyan kell tovább menni és mivel a figmában a görgetés az oldalsó csuszkával lehetséges csak így ezt jelzenem kelett.
-
-Tanulság = A Jegy gobot hangsulyosabá kell tenem és ki kell tesztelni a rendesen görgethető felületet.
-
-##########################################
-
-
-T3 = A feladatot megoldotta
-
-Az esemény oldalán a jegy gombot használta.
-
-Tanulság = A Jegy gobot hangsulyosabá kell tenem és ki kell tesztelni a rendesen görgethető felületet.
-
-
+---
 
 ## Feladatsiker
-| T1       | T2           | T3       |
-| sikerült | segítséggel  | sikerült |
 
+| T1 | T2 | T3 |
+| :--- | :--- | :--- |
+| Sikerült | Segítséggel | Sikerült |
 
-## A három javítás (előtte-utána az img/ mappában)
+---
 
+## A javítás: a jegyvásárlás gomb fehér színnel való kiemelése
 
+### Javítás előtt
+![Javítás előtt](javitas_elott_image)
 
+### Javítás után
+![Javítás után](javitas_utan_image)
