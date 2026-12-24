@@ -37,4 +37,4 @@
 
 ## AI-használat *(a teljes projekt)*
 
-- Helyesírás-javítás
+- Helyesírás-javítás, .md fájlok formázása, prototípus épités
