@@ -34,7 +34,7 @@
 ## A javítás: a jegyvásárlás gomb fehér színnel való kiemelése
 
 ### Javítás előtt
-![Javítás előtt](javitas_elott_image)
+![Javítás előtt](javitas_elott_image.png)
 
 ### Javítás után
-![Javítás után](javitas_utan_image)
+![Javítás után](javitas_utan_image.png)
